@@ -1,0 +1,3 @@
+git init && git add . && git commit -m "Khushiora Sales Tracker - full rewrite"
+git remote add origin https://github.com/hex-muhin/khushiora-sales-tracker.git
+git push -u origin main
